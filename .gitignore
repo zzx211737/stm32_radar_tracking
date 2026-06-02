@@ -1,0 +1,60 @@
+# ============================================================
+# STM32 C 语言工程 .gitignore (Keil MDK-ARM / STM32CubeIDE)
+# 非接触式雷达跟踪与测温系统
+# ============================================================
+
+# --- 编译输出文件 ---
+*.o
+*.obj
+*.elf
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.lnp
+*.sct
+*.dep
+
+# --- Keil MDK-ARM 编译中间文件 ---
+*.crf
+*.d           # 依赖文件
+*.o           # 目标文件
+*.htm         # 编译报告 HTML
+*.build_log.htm
+*.dep         # 依赖关系文件
+
+# --- Keil 工程临时文件 ---
+*.uvguix.*    # 用户 GUI 布局文件（含个人配置）
+*.scvd        # 调试配置文件
+JLinkLog.txt
+*.jlink
+
+# --- STM32CubeIDE 编译输出 ---
+Debug/
+Release/
+.settings/
+*.launch
+
+# --- STM32CubeMX 生成无关文件 ---
+*.mxproject
+*.ioc.bak
+
+# --- IDE / 编辑器文件 ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- CMSIS / HAL 库自带 LICENSE 文件（库文件本身不提交） ---
+# 如需提交库文件，请删除下面两行
+# Drivers/CMSIS/LICENSE.txt
+# Drivers/STM32F4xx_HAL_Driver/LICENSE.txt
+
+# --- 其他 ---
+*.bak
+*.orig
+*.tmp
